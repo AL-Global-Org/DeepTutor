@@ -16,6 +16,7 @@
     "deeptutor/capabilities/ima",
     "deeptutor_cli/kb.py",
     "deeptutor/api/routers/knowledge.py",
+    "deeptutor/api/utils/source_sync.py",
     "deeptutor/api/routers/marginnote4.py",
     "deeptutor/knowledge",
     "deeptutor/services/github_source",
@@ -185,6 +186,11 @@
       "id": "web_source_sync",
       "start": "deeptutor.knowledge.module_service:start_web_source_sync",
       "stop": "deeptutor.knowledge.module_service:stop_web_source_sync"
+    },
+    {
+      "id": "zotero_sync",
+      "start": "deeptutor.knowledge.module_service:start_zotero_sync",
+      "stop": "deeptutor.knowledge.module_service:stop_zotero_sync"
     }
   ],
   "requirements": [
